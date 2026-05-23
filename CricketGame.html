@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cricket Game</title>
+    <link rel="stylesheet" href="CricketGame.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Cricket Game</h1>
+        <div class="scoreboard">
+            <p id="score">Score: 0/0</p>
+            <p id="balls">Balls: 0/6</p>
+            <p id="target"></p>
+            <p id="result"></p>
+        </div>
+        <div class="buttons">
+            <button onclick="game.play(1)">1</button>
+            <button onclick="game.play(2)">2</button>
+            <button onclick="game.play(4)">4</button>
+            <button onclick="game.play(6)">6</button>
+        </div>
+        <button class="restart" onclick="game.restart()">Restart</button>
+    </div>
+    <script src="CricketGame.js"></script>
+</body>
+</html>
